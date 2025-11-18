@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: project2-app
+  labels:
+    app: project2-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: project2-app
+  template:
+    metadata:
+      labels:
+        app: project2-app
+    spec:
+      containers:
+      - name: project2-app
+        image: sundermohansoren/project2-app:latest   # GitHub Actions will update this
+        env:
+        - name: APP_VERSION
+          value: "latest"
+        ports:
+        - containerPort: 3000
+        readinessProbe:
+          httpGet:
+            path: /
+            port: 3000
+          initialDelaySeconds: 5
+          periodSeconds: 5
