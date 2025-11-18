@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: 'https://github.com/SunderMohanSoren/project2-manifests'
+    repoURL: 'https://github.com/SunderMohanSoren/project2-manifests.git'
     path: 'base'
     targetRevision: main
   destination:
