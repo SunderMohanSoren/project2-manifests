@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: project2-app
-        image: sundermohansoren/project2-app:latest   # GitHub Actions will update this
+        image: deep2025sms/project2-app:latest   # GitHub Actions will update this
         env:
         - name: APP_VERSION
           value: "latest"
